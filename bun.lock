@@ -1,10 +1,12 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "ads-as-code",
       "dependencies": {
         "@ai-sdk/anthropic": "^3.0.58",
+        "@upspawn/ads": "^0.3.0",
         "ai": "^6.0.116",
         "google-ads-api": "^23.0.0",
         "stream-chain": "^3.4.1",
@@ -72,6 +74,8 @@
     "@types/bun": ["@types/bun@1.3.10", "", { "dependencies": { "bun-types": "1.3.10" } }, "sha512-0+rlrUrOrTSskibryHbvQkDOWRJwJZqZlxrUs1u4oOoTln8+WIXBPmAuCF35SWB2z4Zl3E84Nl/D0P7803nigQ=="],
 
     "@types/node": ["@types/node@25.5.0", "", { "dependencies": { "undici-types": "~7.18.0" } }, "sha512-jp2P3tQMSxWugkCUKLRPVUpGaL5MVFwF8RDuSRztfwgN1wmqJeMSbKlnEtQqU8UrhTmzEmZdu2I6v2dpp7XIxw=="],
+
+    "@upspawn/ads": ["@upspawn/ads@0.3.0", "", { "dependencies": { "@ai-sdk/anthropic": "^3.0.58", "ai": "^6.0.116", "google-ads-api": "^23.0.0", "stream-chain": "^3.4.1", "stream-json": "^1.9.1", "zod": "^4.3.6" }, "peerDependencies": { "typescript": "^5" }, "bin": { "ads": "cli/index.ts" } }, "sha512-EV9Y1NY0X/iAKEfh8yJYPYN9MgzBSomz/4v04K7O9BV+EvYAlT1EGSsFLLeICo2ZMhEE4hpidKkegm5B/JZD6A=="],
 
     "@vercel/oidc": ["@vercel/oidc@3.1.0", "", {}, "sha512-Fw28YZpRnA3cAHHDlkt7xQHiJ0fcL+NRcIqsocZQUSmbzeIKRpwttJjik5ZGanXP+vlA4SbTg+AbA3bP363l+w=="],
 
